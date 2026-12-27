@@ -10,13 +10,13 @@ pular etapas: o importante é entender e anotar com as minhas palavras.
 
 | Data | Aula | O que eu entendi (com minhas palavras) |
 | --- | --- | --- |
-| 18/12/2026 | [Nº 2 — O que vamos aprender no curso?](https://www.youtube.com/watch?v=xUarb_lxPUc) |  |
-| 21/12/2026 | [Nº 3 — Por que é tão importante aprender IA?](https://www.youtube.com/watch?v=J7ABOxu1sdw) |  |
+| 18/12/2026 | [Nº 2 — O que vamos aprender no curso?](https://www.youtube.com/watch?v=xUarb_lxPUc) | na introdução os professores instigam a não ser um usuário comum a não se limitar a fazer apenas perguntas a IA isso se faz no buscador |
+| 21/12/2026 | [Nº 3 — Por que é tão importante aprender IA?](https://www.youtube.com/watch?v=J7ABOxu1sdw) | a IA tem o potencial para transformar a maneira como realizamos uma série de tarefas, economizando inúmeras horas de esforço humano|
 | 22/12/2026 | [Nº 4 — Tire suas dúvidas do curso com a gente](https://www.youtube.com/watch?v=QAMF8irwPxM) |  |
 | 23/12/2026 | [Nº 5 — Como uma IA funciona?](https://www.youtube.com/watch?v=Sho2hvTQxKE) |  |
 | 24/12/2026 | [Nº 6 — Rode modelos de IA direto no seu PC](https://www.youtube.com/watch?v=WrJBJsb5IDc) |  |
 | 25/12/2026 | [Nº 7 — O que é Inteligência Artificial?](https://www.youtube.com/watch?v=p33lQqS1PnY) |  |
-| 26/12/2026 | [Nº 8 — A novidade Claude AI](https://www.youtube.com/watch?v=cUOM5qi5lyQ) |  |
+| 26/12/2026 | [Nº 8 — A novidade Claude AI](https://www.youtube.com/watch?v=cUOM5qi5lyQ) | O Claude se destaca nas tarefas com grandes volumes de dados, cálculos matemáticos, escrita de código de programação |
 
 > A aula nº 1 da playlist é o vídeo de apresentação do curso.
 
