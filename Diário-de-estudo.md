@@ -1,0 +1,38 @@
+# Diário de estudos 📓
+
+Meu registro, aula por aula, do Curso de Inteligência Artificial do
+**Curso em Vídeo (Gustavo Guanabara / Ramiro Lobo)**.
+
+Estudo um pouco todo dia útil, no horário do almoço. Sem pressa e sem
+pular etapas: o importante é entender e anotar com as minhas palavras.
+
+## Aulas já estudadas
+
+| Data | Aula | O que eu entendi (com minhas palavras) |
+| --- | --- | --- |
+| 18/12/2026 | [Nº 2 — O que vamos aprender no curso?](https://www.youtube.com/watch?v=xUarb_lxPUc) |  |
+| 21/12/2026 | [Nº 3 — Por que é tão importante aprender IA?](https://www.youtube.com/watch?v=J7ABOxu1sdw) |  |
+| 22/12/2026 | [Nº 4 — Tire suas dúvidas do curso com a gente](https://www.youtube.com/watch?v=QAMF8irwPxM) |  |
+| 23/12/2026 | [Nº 5 — Como uma IA funciona?](https://www.youtube.com/watch?v=Sho2hvTQxKE) |  |
+| 24/12/2026 | [Nº 6 — Rode modelos de IA direto no seu PC](https://www.youtube.com/watch?v=WrJBJsb5IDc) |  |
+| 25/12/2026 | [Nº 7 — O que é Inteligência Artificial?](https://www.youtube.com/watch?v=p33lQqS1PnY) |  |
+| 26/12/2026 | [Nº 8 — A novidade Claude AI](https://www.youtube.com/watch?v=cUOM5qi5lyQ) |  |
+
+> A aula nº 1 da playlist é o vídeo de apresentação do curso.
+
+## Próxima aula
+
+- **Nº 9** — segunda-feira, 28/12/2026, às 12:30.
+
+## Depois da base do Guanabara
+
+Nesta ordem, um de cada vez:
+
+1. Introdução à IA Generativa — Google
+2. Fluência em Inteligência Artificial — Fundação Bradesco
+3. Fluência de IA — Microsoft
+4. Introdução à IA Moderna — Cisco
+
+---
+
+Fiel no pouco, aprendendo todo dia. ☕
