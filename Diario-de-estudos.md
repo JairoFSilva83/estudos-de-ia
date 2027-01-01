@@ -17,12 +17,17 @@ pular etapas: o importante é entender e anotar com as minhas palavras.
 | 24/12/2026 | [Nº 6 — Rode modelos de IA direto no seu PC](https://www.youtube.com/watch?v=WrJBJsb5IDc) |  |
 | 25/12/2026 | [Nº 7 — O que é Inteligência Artificial?](https://www.youtube.com/watch?v=p33lQqS1PnY) |  |
 | 26/12/2026 | [Nº 8 — A novidade Claude AI](https://www.youtube.com/watch?v=cUOM5qi5lyQ) | O Claude se destaca nas tarefas com grandes volumes de dados, cálculos matemáticos, escrita de código de programação |
+| 28/12/2026 | [Nº 9 — Aplicações de Inteligências Artificiais](https://www.youtube.com/watch?v=WsQyhzHXRlY) |  |
+| 29/12/2026 | [Nº 10 — Desafios das Inteligências Artificiais](https://www.youtube.com/watch?v=l1hO9B9jM8M) |  |
+| 30/12/2026 | [Nº 11 — Inteligência Artificial hoje e no futuro](https://www.youtube.com/watch?v=BzbxjkNseVU) |  |
+| 31/12/2026 | [Nº 12 — Você sabe o que é Machine Learning?](https://www.youtube.com/watch?v=0mtXae5HhTE) |  |
+| 01/01/2027 | [Nº 13 — Crie e edite imagens com IA](https://www.youtube.com/watch?v=-RuI3BIAXno) | FreePik um buscador de imagens e gerador de imagem por IA. O FreePik é similar ao Canva |
 
 > A aula nº 1 da playlist é o vídeo de apresentação do curso.
 
 ## Próxima aula
 
-- **Nº 9** — segunda-feira, 28/12/2026, às 12:30.
+- **Nº 14** — segunda-feira, 04/01/2027, às 12:30.
 
 ## Depois da base do Guanabara
 
