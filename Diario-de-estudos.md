@@ -20,7 +20,7 @@ pular etapas: o importante é entender e anotar com as minhas palavras.
 | 28/12/2026 | [Nº 9 — Aplicações de Inteligências Artificiais](https://www.youtube.com/watch?v=WsQyhzHXRlY) | Assistentes virtuais: Siri, Alexa. Carros autônomos. Sistemas de recomendação: Serviços como Netflix e Spotify|
 | 29/12/2026 | [Nº 10 — Desafios das Inteligências Artificiais](https://www.youtube.com/watch?v=l1hO9B9jM8M) | Éticas e privacidade dos dados e o uso indevido da IA |
 | 30/12/2026 | [Nº 11 — Inteligência Artificial hoje e no futuro](https://www.youtube.com/watch?v=BzbxjkNseVU) |  |
-| 31/12/2026 | [Nº 12 — Você sabe o que é Machine Learning?](https://www.youtube.com/watch?v=0mtXae5HhTE) |  |
+| 31/12/2026 | [Nº 12 — Você sabe o que é Machine Learning?](https://www.youtube.com/watch?v=0mtXae5HhTE) | Aprendizado de máquina ou Machine Learning é uma subárea da IA. É um conjunto da tecnologia. Fica em desenvolver Sistemas capazes de aprender a partir de dados. |
 | 01/01/2027 | [Nº 13 — Crie e edite imagens com IA](https://www.youtube.com/watch?v=-RuI3BIAXno) | FreePik um buscador de imagens e gerador de imagem por IA. O FreePik é similar ao Canva |
 
 > A aula nº 1 da playlist é o vídeo de apresentação do curso.
